@@ -1,4 +1,4 @@
-<h1 align="center">Hey y'all🦋, I am Rida M. </h1>
+<h1 align="center">hello interne, Rida Here </h1>
 
 <ul>
 <li> 👩🏻‍💻 Studying Business Information Systems BSc Honours at the University of Westminster </li>
